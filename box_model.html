@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="resources/box_model_style.css">
+    <meta charset="UTF-8">
+    <meta name="description" content="Learn about the CSS box model including content, padding, border, and margin.">
+    <meta name="keywords" content="CSS, box model, padding, border, margin, web design">
+    <meta name="author" content="Zaid Yadalla">
+    <title>CSS Box Model</title>
+</head>
+
+<body>
+<ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="running.html">Trail Running</a></li>
+  <li><a href="box_model.html">CSS Box Model</a></li>
+</ul>
+
+    <h1>The CSS Box Model</h1>
+
+    <p>
+        The CSS box model identifies the four parts of the HTML element that 
+        can be styled. Let's consider each part.
+    </p>
+
+    <!-- Added image (place in resources folder as boxmodel.jpg) -->
+    <img src="resources/boxmodel.jpg" alt="Diagram of the CSS box model" width="600" height="400">
+
+    <h2>The four parts of the CSS box model</h2>
+
+    <ol>
+        <li>content</li>
+        <li>padding</li>
+        <li>border</li>
+        <li>margin</li>
+    </ol>
+
+    <p>
+        Each HTML element has a content box. This is the part of the element that 
+        contains the content. The content might be text, an image, or nested HTML 
+        elements. The content box is just big enough to fit the content. You can 
+        change the size of the content box by using the CSS width and height properties.
+    </p>
+
+    <p>
+        Around the content is the padding, border, and margin. The size of each of 
+        these can be set using CSS.
+    </p>
+
+    <table border="1">
+        <tr>
+            <th>Box Part</th>
+            <th>CSS Properties</th>
+            <th>Link to Reference</th>
+        </tr>
+
+        <tr>
+            <td>Content</td>
+            <td>width<br>height</td>
+            <td>none</td>
+        </tr>
+
+        <tr>
+            <td>Padding</td>
+            <td>
+                padding<br>
+                padding-top<br>
+                padding-right<br>
+                padding-bottom<br>
+                padding-left
+            </td>
+            <td>
+                <a href="https://www.w3schools.com/css/css_padding.asp" 
+                   title="Learn about CSS Padding">w3schools CSS Padding</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Border</td>
+            <td>
+                border<br>
+                border-style<br>
+                border-width<br>
+                border-color
+            </td>
+            <td>
+                <a href="https://www.w3schools.com/css/css_border.asp" 
+                   title="Learn about CSS Borders">w3schools CSS Borders</a>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Margin</td>
+            <td>
+                margin<br>
+                margin-top<br>
+                margin-right<br>
+                margin-bottom<br>
+                margin-left
+            </td>
+            <td>
+                <a href="https://www.w3schools.com/css/css_margin.asp" 
+                   title="Learn about CSS Margins">w3schools CSS Margins</a>
+            </td>
+        </tr>
+    </table>
+
+    <h2>The CSS Box Model in Action</h2>
+
+    <h3>Text Content</h3>
+
+    <p class="box-text">
+        We will use this paragraph to demonstrate how the parts of
+        the box model work when the content is text. By adding the 
+        different CSS properties we can see the effect they have.
+    </p>
+
+    <h3>Image Content</h3>
+
+    <!-- Graphic link -->
+    <div class="image-box">
+    <a href="https://css-tricks.com/almanac/properties/b/border/" 
+       title="Learn more about CSS borders">
+        <img src="resources/border.jpg" alt="Example of CSS border styling" width="600" height="400">
+    </a>
+</div>
+
+</body>
+</html>

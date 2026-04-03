@@ -1,0 +1,60 @@
+/* 
+Accent 1: #1A73E8
+Accent 2: #B00020
+*/
+
+/* Body styling */
+body {
+    padding: 20px;
+    font-size: 18px;
+    font-family: Arial, sans-serif;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #1A73E8;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Table styling */
+table {
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 2px solid #B00020;
+    padding: 10px;
+}
+
+/* Links */
+a {
+    color: #1A73E8;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #B00020;
+}
+
+/* Paragraph box model demo */
+.box-text {
+    background-color: #1A73E8;
+    color: white;
+    width: 400px;
+    padding: 20px;
+    border: 4px dashed #B00020;
+    margin: 30px;
+}
+
+/* Image container box model */
+.image-box {
+    background-color: #1A73E8;
+    width: 646px;
+    padding: 20px;
+    border: 6px solid #B00020;
+    margin: 30px;
+}
